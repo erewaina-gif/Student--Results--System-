@@ -1,0 +1,43 @@
+/* استيراد خط عربي حلو */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+body {
+  font-family: 'Cairo', Tahoma, sans-serif;
+  background-color: #f4f6f9;
+}
+
+/* شكل الكروت */
+.card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* العنوان الرئيسي */
+h1 {
+  letter-spacing: 1px;
+}
+
+/* شكل الازرار */
+.btn {
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* صندوق الطلاب */
+#studentsListBox .alert {
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+/* صندوق الخطأ */
+#errorBox {
+  border-radius: 10px;
+  font-weight: bold;
+}

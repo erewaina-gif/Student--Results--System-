@@ -1,0 +1,80 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نظام إدارة النتائج</title>
+  
+  <!-- Bootstrap RTL -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  
+  <!-- ملف الستايل بتاعنا -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+  <div class="container mt-5 mb-5">
+    
+    <h1 class="text-center mb-4 text-primary fw-bold">نظام إدارة النتائج</h1>
+
+<body class="bg-light">
+    <!-- الخطوة 1: حقول الإدخال -->
+    <div class="card p-4 shadow-sm mb-4">
+      <h4 class="mb-3">📝 إضافة طالب جديد</h4>
+      <div class="row g-3">
+        
+        <!-- حقل نص للاسم -->
+        <div class="col-12">
+          <label class="form-label">اسم الطالب</label>
+          <input type="text" id="studentName" class="form-control" placeholder="اكتب اسم الطالب">
+        </div>
+        
+        <!-- 3 حقول أرقام للدرجات -->
+        <div class="col-md-4">
+          <label class="form-label">درجة المادة الأولى</label>
+          <input type="number" id="grade1" class="form-control" placeholder="من 0 إلى 100">
+        </div>
+        <div class="col-md-4">
+          <label class="form-label">درجة المادة الثانية</label>
+          <input type="number" id="grade2" class="form-control" placeholder="من 0 إلى 100">
+        </div>
+        <div class="col-md-4">
+          <label class="form-label">درجة المادة الثالثة</label>
+          <input type="number" id="grade3" class="form-control" placeholder="من 0 إلى 100">
+        </div>
+        
+        <!-- حقل رقم للحضور -->
+        <div class="col-12">
+          <label class="form-label">نسبة الحضور %</label>
+          <input type="number" id="attendance" class="form-control" placeholder="من 0 إلى 100">
+        </div>
+      </div>
+      
+      <!-- زر إضافة طالب -->
+      <button id="addBtn" class="btn btn-success mt-3 w-100">إضافة طالب</button>
+    </div>
+
+    <!-- صندوق عرض رسائل الخطأ باللون الأحمر -->
+    <div id="errorBox" class="alert alert-danger d-none"></div>
+
+    <!-- صندوق عرض قائمة الطلاب -->
+    <div class="card p-4 shadow-sm mb-4">
+      <h4 class="mb-3">📋 قائمة الطلاب المضافين</h4>
+      <div id="studentsListBox" class="text-muted">لم يتم إضافة أي طلاب بعد</div>
+    </div>
+
+    <!-- زر تفعيل لجنة الرأفة -->
+    <button id="raafaBtn" class="btn btn-warning mb-3 w-100 fw-bold">تفعيل لجنة الرأفة</button>
+
+    <!-- صندوق عرض التقرير النهائي -->
+    <div class="card p-4 shadow-sm">
+      <h4 class="mb-3">📊 التقرير النهائي للجنة الرأفة</h4>
+      <div id="reportBox" class="text-muted">اضغط على زر تفعيل لجنة الرأفة لعرض التقرير</div>
+    </div>
+
+  </div>
+
+  <!-- ربط ملف الجافا سكريبت -->
+  <script src="js/main.js"></script>
+</body>
+</html>
